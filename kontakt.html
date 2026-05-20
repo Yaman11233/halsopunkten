@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontakt & bokning — Hälsopunkten</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ─── HEADER ─── -->
+<header id="header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-icon">✦</span>
+      Hälsopunkten
+    </a>
+    <nav class="nav" id="nav">
+      <a href="index.html">Hem</a>
+      <a href="tjanster.html">Tjänster</a>
+      <a href="om-oss.html">Om oss</a>
+      <a href="lakare.html">Läkare</a>
+      <a href="recensioner.html">Recensioner</a>
+      <a href="kontakt.html" class="active">Kontakt</a>
+      <a href="kontakt.html" class="btn btn-primary">Boka tid</a>
+    </nav>
+    <button class="mobile-toggle" id="mobileToggle" aria-label="Meny">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ─── PAGE HERO ─── -->
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="index.html">Hem</a>
+      <span>/</span>
+      <span>Kontakt & bokning</span>
+    </div>
+    <h1 class="display-1 fade-in">Kontakt & <span class="gradient-text">bokning</span></h1>
+    <p class="fade-in fade-in-delay-1">Vi finns här för dig. Ring, maila, boka online eller kom förbi — du är alltid välkommen till Hälsopunkten.</p>
+  </div>
+</section>
+
+<!-- ─── KONTAKTINFO & BOKNINGSFORMULÄR ─── -->
+<section class="section" style="background:var(--clr-white)">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-label">📞 Kom i kontakt</div>
+      <h2 class="display-2">Hitta hit & boka tid</h2>
+      <p class="section-subtitle">Välj det sätt som passar dig bäst — vi hjälper dig vidare oavsett om du vill boka, fråga eller besöka oss.</p>
+    </div>
+    <div class="grid-2">
+      <!-- Vänster: 5 kontaktkort -->
+      <div class="fade-in" style="display:flex;flex-direction:column;gap:16px">
+        <div class="card" style="padding:24px 28px;display:flex;align-items:center;gap:20px;border:none;box-shadow:var(--shadow-sm);background:linear-gradient(135deg,var(--clr-primary-light) 0%,var(--clr-white) 100%)">
+          <div style="width:52px;height:52px;border-radius:var(--radius-sm);background:var(--clr-primary);display:flex;align-items:center;justify-content:center;font-size:24px;color:#fff;flex-shrink:0">📍</div>
+          <div>
+            <h3 class="heading-3" style="margin-bottom:2px;font-size:15px">Adress</h3>
+            <p class="body-regular" style="font-size:14px;color:var(--clr-text)">Storgatan 42, 111 22 Stockholm</p>
+            <p class="body-small" style="margin-top:2px">Centralt beläget mitt i city — nära till tunnelbana och busshållplatser.</p>
+          </div>
+        </div>
+        <div class="card" style="padding:24px 28px;display:flex;align-items:center;gap:20px;border:none;box-shadow:var(--shadow-sm);background:linear-gradient(135deg,var(--clr-primary-light) 0%,var(--clr-white) 100%)">
+          <div style="width:52px;height:52px;border-radius:var(--radius-sm);background:var(--clr-primary);display:flex;align-items:center;justify-content:center;font-size:24px;color:#fff;flex-shrink:0">📞</div>
+          <div>
+            <h3 class="heading-3" style="margin-bottom:2px;font-size:15px">Telefon</h3>
+            <p class="body-regular" style="font-size:14px;color:var(--clr-text)"><a href="tel:0812345600" style="font-weight:600;color:var(--clr-primary)">08-123 456 00</a></p>
+            <p class="body-small" style="margin-top:2px">Telefontid: Mån–Fre 08.00–17.00. Lämna gärna meddelande på vår telefonsvarare — vi återkopplar inom 2 timmar under öppettider.</p>
+          </div>
+        </div>
+        <div class="card" style="padding:24px 28px;display:flex;align-items:center;gap:20px;border:none;box-shadow:var(--shadow-sm);background:linear-gradient(135deg,var(--clr-primary-light) 0%,var(--clr-white) 100%)">
+          <div style="width:52px;height:52px;border-radius:var(--radius-sm);background:var(--clr-primary);display:flex;align-items:center;justify-content:center;font-size:24px;color:#fff;flex-shrink:0">✉️</div>
+          <div>
+            <h3 class="heading-3" style="margin-bottom:2px;font-size:15px">E-post</h3>
+            <p class="body-regular" style="font-size:14px;color:var(--clr-text)"><a href="mailto:info@halsopunkten.se" style="font-weight:600;color:var(--clr-primary)">info@halsopunkten.se</a></p>
+            <p class="body-small" style="margin-top:2px">Vi svarar inom 24 timmar på vardagar. För akuta ärenden, ring oss istället eller kontakta 1177.</p>
+          </div>
+        </div>
+        <div class="card" style="padding:24px 28px;display:flex;align-items:center;gap:20px;border:none;box-shadow:var(--shadow-sm);background:linear-gradient(135deg,var(--clr-primary-light) 0%,var(--clr-white) 100%)">
+          <div style="width:52px;height:52px;border-radius:var(--radius-sm);background:var(--clr-primary);display:flex;align-items:center;justify-content:center;font-size:24px;color:#fff;flex-shrink:0">🕐</div>
+          <div>
+            <h3 class="heading-3" style="margin-bottom:2px;font-size:15px">Öppettider</h3>
+            <div style="display:grid;grid-template-columns:auto 1fr;gap:3px 16px;font-size:14px;margin-top:4px">
+              <span style="font-weight:600;color:var(--clr-text)">Måndag–Fredag:</span><span style="color:var(--clr-text)">08.00–18.00</span>
+              <span style="font-weight:600;color:var(--clr-text)">Lördag:</span><span style="color:var(--clr-text)">10.00–14.00</span>
+              <span style="font-weight:600;color:var(--clr-text)">Söndag:</span><span style="color:var(--clr-text-light)">Stängt</span>
+            </div>
+            <p class="body-small" style="margin-top:4px">Drop-in gäller mån–fre 08.00–18.00. Kvällstider efter bokning.</p>
+          </div>
+        </div>
+        <div class="card" style="padding:24px 28px;display:flex;align-items:center;gap:20px;border:none;box-shadow:var(--shadow-sm);background:linear-gradient(135deg,var(--clr-primary-light) 0%,var(--clr-white) 100%)">
+          <div style="width:52px;height:52px;border-radius:var(--radius-sm);background:var(--clr-primary);display:flex;align-items:center;justify-content:center;font-size:24px;color:#fff;flex-shrink:0">🚗</div>
+          <div>
+            <h3 class="heading-3" style="margin-bottom:2px;font-size:15px">Parkering</h3>
+            <p class="body-regular" style="font-size:14px;color:var(--clr-text)">Parkeringshus mittemot kliniken</p>
+            <p class="body-small" style="margin-top:2px">15 kr/tim. Motorcykelparkering finns på husets baksida. Cykelparkering direkt utanför entrén.</p>
+          </div>
+        </div>
+        <div style="margin-top:12px">
+          <a href="tel:0812345600" class="btn btn-primary btn-lg" style="width:100%">Ring oss — 08-123 456 00</a>
+        </div>
+      </div>
+
+      <!-- Höger: Fullt bokningsformulär -->
+      <div class="card fade-in fade-in-delay-1" style="padding:40px 36px;border:none;box-shadow:var(--shadow-md)">
+        <div style="margin-bottom:24px">
+          <h3 class="heading-1" style="margin-bottom:6px;font-size:24px">Boka tid online</h3>
+          <p class="body-regular" style="font-size:14px">Fyll i formuläret nedan så kontaktar vi dig inom kort för att bekräfta din tid. Du kan även ringa oss om du föredrar det.</p>
+        </div>
+        <form id="bookingForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Namn *</label>
+              <input type="text" id="name" class="form-control" placeholder="Ditt fullständiga namn" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Telefon *</label>
+              <input type="tel" id="phone" class="form-control" placeholder="070-123 45 67" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">E-post *</label>
+            <input type="email" id="email" class="form-control" placeholder="din.email@exempel.se" required>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="visitType">Typ av besök *</label>
+              <select id="visitType" class="form-control" required>
+                <option value="" disabled selected>Välj typ av besök</option>
+                <option value="allmanlakarvard">Allmänläkarvård</option>
+                <option value="vaccination">Vaccination</option>
+                <option value="halsokontroll">Hälsokontroll</option>
+                <option value="stress">Stress & mental hälsa</option>
+                <option value="sjukskrivning">Sjukskrivning & intyg</option>
+                <option value="receptfornyelse">Receptförnyelse</option>
+                <option value="digitalt">Digitalt vårdmöte (video)</option>
+                <option value="annat">Annat</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="doctor">Önskad läkare</label>
+              <select id="doctor" class="form-control">
+                <option value="" selected>Ingen preferens</option>
+                <option value="anna">Dr. Anna Lindström — Allmänmedicin</option>
+                <option value="jonas">Dr. Jonas Bergström — Allmänmedicin</option>
+                <option value="sofia">Dr. Sofia Ek — Kardiologi</option>
+                <option value="mikael">Dr. Mikael Norén — Pediatrik</option>
+                <option value="emma">Dr. Emma Sjöberg — Psykiatri</option>
+                <option value="karin">Dr. Karin Lund — Dermatologi</option>
+                <option value="lars">Dr. Lars Holm — Ortopedi</option>
+                <option value="elin">Dr. Elin Wijk — Allmänmedicin</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="date">Önskat datum *</label>
+            <input type="date" id="date" class="form-control" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Meddelande (valfritt)</label>
+            <textarea id="message" class="form-control" placeholder="Berätta gärna om dina besvär, önskemål om tidpunkt eller annat vi bör veta inför ditt besök..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg" style="width:100%;margin-top:8px">Skicka bokningsförfrågan →</button>
+          <p class="body-small" style="text-align:center;margin-top:12px">Vi behandlar dina personuppgifter enligt GDPR. Läs vår <a href="#" style="color:var(--clr-primary);text-decoration:underline">integritetspolicy</a>.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── KARTA ─── -->
+<section class="section" style="background:var(--clr-bg);padding:80px 0">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-label">🗺️ Hitta hit</div>
+      <h2 class="display-2">Vår lokalisering</h2>
+      <p class="section-subtitle">Hälsopunkten ligger centralt på Storgatan 42 — mitt i Stockholm med goda kommunikationer.</p>
+    </div>
+    <div class="map-container fade-in" style="max-width:900px;margin:0 auto;border-radius:var(--radius-md);overflow:hidden;box-shadow:var(--shadow-lg)">
+      <iframe
+        src="https://www.openstreetmap.org/export/embed.html?bbox=18.0486,59.3209,18.0586,59.3309&layer=mapnik"
+        style="width:100%;height:400px;border:none;display:block"
+        title="OpenStreetMap - Hälsopunkten"
+        loading="lazy"
+      ></iframe>
+    </div>
+    <div class="fade-in" style="text-align:center;margin-top:20px;font-size:13px;color:var(--clr-text-lighter)">
+      <a href="https://www.openstreetmap.org/#map=17/59.3259/18.0536" target="_blank" rel="noopener" style="color:var(--clr-primary);text-decoration:underline">Visa större karta på OpenStreetMap →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── AKUTINFO-RUTA ─── -->
+<section class="section" style="background:var(--clr-white);padding:60px 0">
+  <div class="container">
+    <div class="fade-in" style="background:linear-gradient(135deg,#fff5f5 0%,#fff0ee 100%);border:2px solid var(--clr-danger);border-radius:var(--radius-lg);padding:40px 44px;box-shadow:var(--shadow-md);max-width:800px;margin:0 auto">
+      <div style="display:flex;align-items:flex-start;gap:20px;flex-wrap:wrap">
+        <div style="width:64px;height:64px;border-radius:50%;background:var(--clr-danger);display:flex;align-items:center;justify-content:center;font-size:32px;color:#fff;flex-shrink:0">⚕️</div>
+        <div style="flex:1;min-width:240px">
+          <h3 style="font-size:22px;font-weight:700;color:var(--clr-danger);margin-bottom:8px">🚨 Akuta besvär?</h3>
+          <p style="font-size:14px;line-height:1.7;color:var(--clr-text);margin-bottom:4px"><strong>Vid livshotande tillstånd — ring alltid 112.</strong></p>
+          <p style="font-size:14px;line-height:1.7;color:var(--clr-text-light);margin-bottom:16px">Vid akuta men inte livshotande besvär kan du ringa 1177 för sjukvårdsrådgivning dygnet runt. Våra drop-in-tider är avsedda för lättare akuta besvär som inte kräver omedelbar ambulansvård.</p>
+          <div style="display:flex;gap:12px;flex-wrap:wrap">
+            <a href="tel:112" class="btn" style="background:var(--clr-danger);color:#fff;padding:12px 24px;font-size:14px;font-weight:700;box-shadow:0 4px 15px rgba(231,111,81,0.35)">Ring 112</a>
+            <a href="tel:1177" class="btn btn-outline" style="border-color:var(--clr-danger);color:var(--clr-danger);padding:12px 24px;font-size:14px">Ring 1177</a>
+            <a href="kontakt.html#faq" style="display:inline-flex;align-items:center;gap:6px;padding:12px 24px;font-size:14px;font-weight:500;color:var(--clr-text-light)">Läs mer i FAQ →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FAQ-ACCORDION ─── -->
+<section class="section" style="background:linear-gradient(135deg,var(--clr-bg) 0%,var(--clr-primary-light) 100%)" id="faq">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-label">❓ Vanliga frågor</div>
+      <h2 class="display-2">FAQ — det här undrar våra patienter</h2>
+      <p class="section-subtitle">Svar på de vanligaste frågorna om att besöka Hälsopunkten. Hittar du inte svar här? Hör gärna av dig till oss!</p>
+    </div>
+    <div class="accordion fade-in" style="max-width:760px;margin:0 auto;background:var(--clr-white);box-shadow:var(--shadow-sm)">
+      <!-- Fråga 1 -->
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span>Hur bokar jag en tid?</span>
+          <span class="icon">▼</span>
+        </button>
+        <div class="accordion-content">
+          <div class="accordion-content-inner">
+            <p>Det finns flera sätt att boka en tid hos oss på Hälsopunkten:</p>
+            <ul style="margin-top:8px;padding-left:20px;list-style:disc;display:flex;flex-direction:column;gap:6px">
+              <li><strong>Online:</strong> Fyll i bokningsformuläret ovan på denna sida så kontaktar vi dig för att bekräfta tid. Du kan även boka via vår digitala patientportal — du får inloggningsuppgifter vid ditt första besök.</li>
+              <li><strong>Telefon:</strong> Ring oss på <a href="tel:0812345600" style="color:var(--clr-primary);font-weight:600">08-123 456 00</a> under våra telefontider (mån–fre 08.00–17.00). Vår reception hjälper dig att hitta en tid som passar.</li>
+              <li><strong>På plats:</strong> Kom förbi vår reception på Storgatan 42 under öppettider. Vår personal bokar dig direkt och du får en tid omgående.</li>
+              <li><strong>Digitalt vårdmöte:</strong> För dig som föredrar att träffa läkare på distans bokar du en video-tid via formuläret ovan eller per telefon.</li>
+            </ul>
+            <p style="margin-top:10px;font-size:13px;color:var(--clr-text-lighter)">💡 <em>Tips!</em> Tider bokade online bekräftas alltid via telefon eller SMS inom 24 timmar. Om du inte hör av dig, vänligen ring oss för att säkerställa att din bokning har registrerats.</p>
+          </div>
+        </div>
+      </div>
+      <!-- Fråga 2 -->
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span>Vad kostar ett läkarbesök?</span>
+          <span class="icon">▼</span>
+        </button>
+        <div class="accordion-content">
+          <div class="accordion-content-inner">
+            <p>Våra priser är i enlighet med svensk sjukvårdsstandard och patientavgifter för offentligt finansierad vård. Här är en översikt över våra vanligaste avgifter:</p>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 24px;margin-top:10px;font-size:14px">
+              <span style="font-weight:600;color:var(--clr-text)">Läkarbesök (allmänmedicin):</span><span>ca 200–250 kr</span>
+              <span style="font-weight:600;color:var(--clr-text)">Specialistläkarbesök:</span><span>ca 250–300 kr</span>
+              <span style="font-weight:600;color:var(--clr-text)">Digitalt vårdmöte:</span><span>200 kr</span>
+              <span style="font-weight:600;color:var(--clr-text)">Vaccination (per dos):</span><span>150–400 kr</span>
+              <span style="font-weight:600;color:var(--clr-text)">Hälsokontroll (bas):</span><span>300 kr</span>
+              <span style="font-weight:600;color:var(--clr-text)">Intyg & sjukskrivning:</span><span>200–400 kr</span>
+            </div>
+            <p style="margin-top:10px"><strong>Frikort:</strong> När du har betalat totalt 1 400 kr i patientavgifter under en 12-månadersperiod får du frikort. Därefter är alla besök kostnadsfria under återstoden av perioden. Vi hjälper dig gärna att hålla koll på dina betalningar.</p>
+            <p style="margin-top:6px;font-size:13px;color:var(--clr-text-lighter)">💳 Betalning: Swish, kort eller faktura. Vi tar emot de flesta större kort.</p>
+          </div>
+        </div>
+      </div>
+      <!-- Fråga 3 -->
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span>Har ni drop-in?</span>
+          <span class="icon">▼</span>
+        </button>
+        <div class="accordion-content">
+          <div class="accordion-content-inner">
+            <p><strong>Ja, absolut!</strong> Vi erbjuder drop-in för lättare akuta besvär och enklare konsultationer under följande tider:</p>
+            <ul style="margin-top:8px;padding-left:20px;list-style:disc;display:flex;flex-direction:column;gap:6px">
+              <li><strong>Måndag–Fredag:</strong> 08.00–18.00 (drop-in under hela öppettiden)</li>
+              <li><strong>Lördag:</strong> 10.00–14.00 (endast drop-in, ingen förbokning)</li>
+            </ul>
+            <p style="margin-top:10px">Drop-in passar bra för mindre akuta besvär som förkylning, lätt feber, mindre skärsår, urinvägsinfektion, öroninflammation, utslag, ledsmärtor eller receptförnyelse. Om du har ett mer komplext vårdbehov rekommenderar vi att du bokar en tid i förväg så att vi kan avsätta tillräckligt med tid för dig.</p>
+            <p style="margin-top:8px;font-size:13px;color:var(--clr-text-lighter)">⏱️ <em>Observera:</em> Väntetiden vid drop-in kan variera beroende på patienttryck. Vi gör vårt bästa för att alla ska få vård så snart som möjligt.</p>
+          </div>
+        </div>
+      </div>
+      <!-- Fråga 4 -->
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span>Kan jag få digital vård?</span>
+          <span class="icon">▼</span>
+        </button>
+        <div class="accordion-content">
+          <div class="accordion-content-inner">
+            <p><strong>Ja!</strong> Hos Hälsopunkten erbjuder vi digitala vårdmöten via video — för dig som vill ha vård på distans. Det är ett smidigt och tryggt alternativ till fysiska besök när du inte behöver bli undersökt på plats.</p>
+            <p style="margin-top:10px"><strong>Vad passar för digital vård?</strong></p>
+            <ul style="margin-top:4px;padding-left:20px;list-style:disc;display:flex;flex-direction:column;gap:4px">
+              <li>Uppföljning av kroniska sjukdomar (t.ex. högt blodtryck eller diabetes)</li>
+              <li>Receptförnyelse och provsvar</li>
+              <li>Samtal om stress, ångest eller sömnproblem</li>
+              <li>Sjukskrivning och intyg</li>
+              <li>Rådgivning och information om behandling</li>
+            </ul>
+            <p style="margin-top:10px"><strong>Så här fungerar det:</strong> Du bokar en digital tid precis som vanligt — välj "Digitalt vårdmöte (video)" i bokningsformuläret eller säg till när du ringer. Inför mötet får du en länk via e-post eller SMS. Klicka på länken vid utsatt tid så möter du din läkare via videolänk. Inget nedladdningsbart program behövs — det fungerar direkt i webbläsaren på din dator, surfplatta eller telefon.</p>
+            <p style="margin-top:8px;font-size:13px;color:var(--clr-text-lighter)">🔒 <em>Sekretess:</em> Alla digitala vårdmöten sker via en krypterad och GDPR-säker plattform.</p>
+          </div>
+        </div>
+      </div>
+      <!-- Fråga 5 -->
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span>Hur gör jag för att förnya ett recept?</span>
+          <span class="icon">▼</span>
+        </button>
+        <div class="accordion-content">
+          <div class="accordion-content-inner">
+            <p>Att förnya ett recept hos oss är enkelt och kan göras på flera sätt:</p>
+            <ul style="margin-top:8px;padding-left:20px;list-style:disc;display:flex;flex-direction:column;gap:6px">
+              <li><strong>Via telefon:</strong> Ring oss på <a href="tel:0812345600" style="color:var(--clr-primary);font-weight:600">08-123 456 00</a> under telefontid och meddela att du behöver förnya ett recept. Uppge ditt personnummer och vilket läkemedel det gäller. Om du har en pågående behandling och läkaren bedömer att förnyelse är lämplig skickas receptet elektroniskt till ditt apotek inom 24 timmar.</li>
+              <li><strong>Via bokning:</strong> Boka en kort läkartid (digitalt eller på plats) för receptförnyelse. Detta krävs om det har gått lång tid sedan din senaste bedömning eller om din dos behöver justeras.</li>
+              <li><strong>Via 1177:e-tjänster:</strong> Om du har tillgång till 1177:s e-tjänster kan du skicka en receptförnyelseförfrågan digitalt. Vi behandlar förfrågningar inom 1–2 vardagar.</li>
+            </ul>
+            <p style="margin-top:10px"><strong>Viktigt att tänka på:</strong> För vissa läkemedel (t.ex. narkotikaklassade preparat) krävs alltid ett personligt läkarbesök för receptförnyelse. Planera i god tid — vänta inte tills medicinen tar slut!</p>
+          </div>
+        </div>
+      </div>
+      <!-- Fråga 6 -->
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span>Vad gör jag vid akuta besvär?</span>
+          <span class="icon">▼</span>
+        </button>
+        <div class="accordion-content">
+          <div class="accordion-content-inner">
+            <p>Vi tar dina besvär på största allvar. Här är en guide för vad du ska göra beroende på hur akut ditt tillstånd är:</p>
+            <div style="margin-top:10px;display:flex;flex-direction:column;gap:12px">
+              <div style="background:#fde8e3;border-left:4px solid var(--clr-danger);padding:12px 16px;border-radius:var(--radius-sm)">
+                <strong style="color:var(--clr-danger);font-size:14px">🚨 Livshotande tillstånd — ring 112</strong>
+                <p style="font-size:13px;margin-top:4px;color:var(--clr-text)">Vid bröstsmärta, andningssvårigheter, kraftig blödning, medvetslöshet, misstänkt stroke (förlamning, talsvårigheter) eller allvarlig allergisk reaktion. Ring 112 omedelbart. Beskriv dina symtom tydligt och följ operatörens instruktioner.</p>
+              </div>
+              <div style="background:#fff3e0;border-left:4px solid var(--clr-warm);padding:12px 16px;border-radius:var(--radius-sm)">
+                <strong style="color:#c77d3a;font-size:14px">⚠️ Akuta men inte livshotande — ring 1177</strong>
+                <p style="font-size:13px;margin-top:4px;color:var(--clr-text)">Vid hög feber som inte går ner, kraftig huvudvärk, magsmärtor, kräkningar, misstänkt urinvägsinfektion, utslag med feber eller efter ett lindrigare fall. Ring 1177 för sjukvårdsrådgivning — de har sjuksköterskor som bedömer dina symtom dygnet runt och hjälper dig vidare.</p>
+              </div>
+              <div style="background:#e8f5e9;border-left:4px solid #2e7d32;padding:12px 16px;border-radius:var(--radius-sm)">
+                <strong style="color:#2e7d32;font-size:14px">✅ Mindre akuta besvär — kom till oss på drop-in</strong>
+                <p style="font-size:13px;margin-top:4px;color:var(--clr-text)">Vid förkylning, lindrig feber, mindre skärsår, öronvärk, lindriga utslag, hosta eller andra lättare besvär är du varmt välkommen till vår drop-in mån–fre 08.00–18.00 eller lör 10.00–14.00.</p>
+              </div>
+            </div>
+            <p style="margin-top:12px;font-size:13px;color:var(--clr-text-lighter)">📌 <em>Spara dessa nummer:</em> 112 (akut), 1177 (rådgivning), 08-123 456 00 (Hälsopunkten).</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── CTA BANNER ─── -->
+<section class="section" style="background:linear-gradient(135deg,var(--clr-primary) 0%,#085555 100%);padding:80px 0;text-align:center;color:#fff">
+  <div class="container fade-in">
+    <div style="display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,0.1);padding:6px 18px;border-radius:50px;font-size:13px;font-weight:600;margin-bottom:16px">💚 Redo att besöka oss?</div>
+    <h2 class="display-2" style="color:#fff;margin-bottom:16px">Vi ser fram emot att träffa dig</h2>
+    <p style="color:rgba(255,255,255,0.7);font-size:17px;max-width:500px;margin:0 auto 28px">Oavsett om du behöver en rutinkontroll, vaccin eller bara har en fråga — vi finns här för dig. Välkommen till Hälsopunkten.</p>
+    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap">
+      <a href="tel:0812345600" class="btn btn-white btn-lg">Ring 08-123 456 00</a>
+      <a href="mailto:info@halsopunkten.se" class="btn btn-outline btn-lg" style="border-color:rgba(255,255,255,0.3);color:#fff">Mejla oss</a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOOTER ─── -->
+<footer>
+  <div class="container footer-main">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">✦</span>
+          Hälsopunkten
+        </a>
+        <p>En allmänklinik med fokus på trygg, personlig och tillgänglig vård för hela familjen. Storgatan 42, Stockholm.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Facebook">fb</a>
+          <a href="#" aria-label="Instagram">ig</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+      <div>
+        <h4>Tjänster</h4>
+        <ul>
+          <li><a href="tjanster.html">Allmänläkarvård</a></li>
+          <li><a href="tjanster.html">Vaccinationer</a></li>
+          <li><a href="tjanster.html">Hälsokontroll</a></li>
+          <li><a href="tjanster.html">Stress & mental hälsa</a></li>
+          <li><a href="tjanster.html">Barn & ungdomsvård</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Om oss</h4>
+        <ul>
+          <li><a href="om-oss.html">Vår historia</a></li>
+          <li><a href="lakare.html">Vårt team</a></li>
+          <li><a href="recensioner.html">Recensioner</a></li>
+          <li><a href="#">Lediga tjänster</a></li>
+          <li><a href="#">Integritetspolicy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        <ul>
+          <li><a href="kontakt.html">Boka tid</a></li>
+          <li><a href="tel:0812345600">08-123 456 00</a></li>
+          <li><a href="mailto:info@halsopunkten.se">info@halsopunkten.se</a></li>
+          <li><a href="kontakt.html">Vanliga frågor</a></li>
+          <li><a href="#">Patienträttigheter</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 Hälsopunkten — Alla rättigheter reserverade.</span>
+    <span>Webbplatsen är endast avsedd för informationsändamål.</span>
+  </div>
+</footer>
+
+<script>
+// Mobile toggle
+const toggle = document.getElementById('mobileToggle');
+const nav = document.getElementById('nav');
+toggle.addEventListener('click', () => {
+  toggle.classList.toggle('active');
+  nav.classList.toggle('open');
+});
+document.querySelectorAll('.nav a').forEach(a => {
+  a.addEventListener('click', () => {
+    if (window.innerWidth <= 768) {
+      toggle.classList.remove('active');
+      nav.classList.remove('open');
+    }
+  });
+});
+// Header scroll
+document.getElementById('header').classList.toggle('scrolled', window.scrollY > 20);
+window.addEventListener('scroll', () => {
+  document.getElementById('header').classList.toggle('scrolled', window.scrollY > 20);
+});
+// Scroll animations
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+  });
+}, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+// Accordion toggle
+document.querySelectorAll('.accordion-trigger').forEach(trigger => {
+  trigger.addEventListener('click', () => {
+    const item = trigger.closest('.accordion-item');
+    const wasOpen = item.classList.contains('open');
+    // Close all siblings
+    const accordion = item.closest('.accordion');
+    accordion.querySelectorAll('.accordion-item').forEach(sibling => {
+      sibling.classList.remove('open');
+      sibling.querySelector('.accordion-trigger').setAttribute('aria-expanded', 'false');
+    });
+    // Toggle current
+    if (!wasOpen) {
+      item.classList.add('open');
+      trigger.setAttribute('aria-expanded', 'true');
+    }
+  });
+});
+</script>
+
+</body>
+</html>

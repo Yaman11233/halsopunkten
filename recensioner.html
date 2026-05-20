@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Recensioner — Hälsopunkten</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ─── HEADER ─── -->
+<header id="header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-icon">✦</span>
+      Hälsopunkten
+    </a>
+    <nav class="nav" id="nav">
+      <a href="index.html">Hem</a>
+      <a href="tjanster.html">Tjänster</a>
+      <a href="om-oss.html">Om oss</a>
+      <a href="lakare.html">Läkare</a>
+      <a href="recensioner.html" class="active">Recensioner</a>
+      <a href="kontakt.html">Kontakt</a>
+      <a href="kontakt.html" class="btn btn-primary">Boka tid</a>
+    </nav>
+    <button class="mobile-toggle" id="mobileToggle" aria-label="Meny">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ─── PAGE HERO ─── -->
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="index.html">Hem</a>
+      <span>/</span>
+      <span>Recensioner</span>
+    </div>
+    <h1 class="display-1 fade-in">Vad våra patienter <span class="gradient-text">säger</span></h1>
+    <p class="fade-in fade-in-delay-1">Äkta omdömen från riktiga patienter. Läs vad andra tycker om Hälsopunkten — och dela gärna din egen upplevelse.</p>
+  </div>
+</section>
+
+<!-- ─── BETYGSÖVERSIKT ─── -->
+<section class="section" style="background:var(--clr-white)">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-label">⭐ Samlat betyg</div>
+      <h2 class="display-2">Patienternas röst</h2>
+      <p class="section-subtitle">Våra patienter ger oss ett genomsnittsbetyg på 4.9 av 5 — här är fördelningen.</p>
+    </div>
+    <div class="fade-in" style="display:grid;grid-template-columns:1fr 1.6fr;gap:60px;align-items:center;max-width:800px;margin:0 auto">
+      <!-- Big rating score -->
+      <div style="text-align:center;padding:40px 32px;background:linear-gradient(135deg,var(--clr-primary-light),#f0fdfa);border-radius:var(--radius-lg);box-shadow:var(--shadow-sm)">
+        <div style="font-size:clamp(56px,6vw,80px);font-weight:800;color:var(--clr-primary);letter-spacing:-0.04em;line-height:1;margin-bottom:6px">4.9</div>
+        <div style="display:flex;justify-content:center;gap:3px;font-size:26px;margin-bottom:8px;color:#ffd700">
+          <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+        </div>
+        <div style="font-size:14px;color:var(--clr-text-light);font-weight:500">av 5 — baserat på 1 247 omdömen</div>
+        <div style="display:flex;justify-content:center;gap:16px;margin-top:20px;flex-wrap:wrap">
+          <span class="badge badge-primary" style="font-size:12px;padding:5px 14px">🏥 1177: 4.8</span>
+          <span class="badge badge-primary" style="font-size:12px;padding:5px 14px;background:#fff3e0;color:#c77d3a">📱 Google: 4.9</span>
+        </div>
+      </div>
+      <!-- Rating distribution bars -->
+      <div style="padding:8px 0">
+        <div class="rating-bar">
+          <span class="rating-bar-label">5 ★</span>
+          <div class="rating-bar-track">
+            <div class="rating-bar-fill" style="width:82%"></div>
+          </div>
+          <span style="font-size:13px;font-weight:600;color:var(--clr-text);width:40px;text-align:left;flex-shrink:0">82%</span>
+        </div>
+        <div class="rating-bar">
+          <span class="rating-bar-label">4 ★</span>
+          <div class="rating-bar-track">
+            <div class="rating-bar-fill" style="width:12%"></div>
+          </div>
+          <span style="font-size:13px;font-weight:600;color:var(--clr-text);width:40px;text-align:left;flex-shrink:0">12%</span>
+        </div>
+        <div class="rating-bar">
+          <span class="rating-bar-label">3 ★</span>
+          <div class="rating-bar-track">
+            <div class="rating-bar-fill" style="width:4%"></div>
+          </div>
+          <span style="font-size:13px;font-weight:600;color:var(--clr-text);width:40px;text-align:left;flex-shrink:0">4%</span>
+        </div>
+        <div class="rating-bar">
+          <span class="rating-bar-label">2 ★</span>
+          <div class="rating-bar-track">
+            <div class="rating-bar-fill" style="width:1%"></div>
+          </div>
+          <span style="font-size:13px;font-weight:600;color:var(--clr-text);width:40px;text-align:left;flex-shrink:0">1%</span>
+        </div>
+        <div class="rating-bar">
+          <span class="rating-bar-label">1 ★</span>
+          <div class="rating-bar-track">
+            <div class="rating-bar-fill" style="width:1%"></div>
+          </div>
+          <span style="font-size:13px;font-weight:600;color:var(--clr-text);width:40px;text-align:left;flex-shrink:0">1%</span>
+        </div>
+      </div>
+    </div>
+    <style>
+      @media(max-width:768px){
+        div[style*="grid-template-columns:1fr 1.6fr;gap:60px;align-items:center"]{grid-template-columns:1fr!important;gap:32px!important}
+      }
+    </style>
+  </div>
+</section>
+
+<!-- ─── PATIENTBERÄTTELSER ─── -->
+<section class="section" style="background:linear-gradient(135deg,var(--clr-bg) 0%,var(--clr-primary-light) 100%)">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-label">💬 Patientberättelser</div>
+      <h2 class="display-2">Vad våra patienter tycker</h2>
+      <p class="section-subtitle">Varje berättelse är unik. Här är ett urval av omdömen från våra patienter — precis som de skrivit dem.</p>
+    </div>
+
+    <div class="grid-3">
+
+      <!-- ─── SOFIA BERG ─── -->
+      <div class="card fade-in" style="padding:36px 32px;display:flex;flex-direction:column">
+        <div class="testimonial-stars" style="display:flex;gap:3px;font-size:20px;color:#ffd700;margin-bottom:14px">
+          <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+        </div>
+        <p class="body-regular" style="font-style:italic;font-size:15px;line-height:1.75;margin-bottom:20px;flex:1">
+          "Äntligen en vårdcentral som tar sig tid! Dr. Lindström lyssnade verkligen på alla mina besvär utan att stressa. För första gången på länge kände jag mig sedd som patient. Hon förklarade allt grundligt och la upp en tydlig plan framåt. Kan varmt rekommendera Hälsopunkten till alla som söker en trygg och personlig vård."
+        </p>
+        <div style="display:flex;align-items:center;gap:14px">
+          <div style="width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--clr-primary),var(--clr-accent));display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 4px 12px rgba(10,110,110,0.15)">
+            <span style="font-size:18px;font-weight:700;color:#fff">SB</span>
+          </div>
+          <div style="flex:1;min-width:0">
+            <div style="font-size:15px;font-weight:650;color:var(--clr-text);line-height:1.2">Sofia Berg</div>
+            <span class="badge badge-primary" style="font-size:11px;padding:3px 10px;margin-top:4px">✅ Verifierad patient · 3 år</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ─── MAGNUS NORÉN ─── -->
+      <div class="card fade-in fade-in-delay-1" style="padding:36px 32px;display:flex;flex-direction:column">
+        <div class="testimonial-stars" style="display:flex;gap:3px;font-size:20px;color:#ffd700;margin-bottom:14px">
+          <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+        </div>
+        <p class="body-regular" style="font-style:italic;font-size:15px;line-height:1.75;margin-bottom:20px;flex:1">
+          "Snabb bokning, kort väntetid och proffsigt bemötande — precis vad man önskar sig av en vårdcentral. Jag bokade tid online på kvällen och fick en tid redan nästa förmiddag. Väl på plats blev jag insläppt prick min utsatta tid. Dr. Johansson var noggrann, lyhörd och gav mig tydliga råd. Helt klart bästa vårdcentralen i Stockholm sedan 2020."
+        </p>
+        <div style="display:flex;align-items:center;gap:14px">
+          <div style="width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#2a9d8f,#0a6e6e);display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 4px 12px rgba(10,110,110,0.15)">
+            <span style="font-size:18px;font-weight:700;color:#fff">MN</span>
+          </div>
+          <div style="flex:1;min-width:0">
+            <div style="font-size:15px;font-weight:650;color:var(--clr-text);line-height:1.2">Magnus Norén</div>
+            <span class="badge badge-primary" style="font-size:11px;padding:3px 10px;margin-top:4px">✅ Verifierad patient · Sedan 2020</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ─── LINDA EKSTRÖM ─── -->
+      <div class="card fade-in fade-in-delay-2" style="padding:36px 32px;display:flex;flex-direction:column">
+        <div class="testimonial-stars" style="display:flex;gap:3px;font-size:20px;color:#ffd700;margin-bottom:14px">
+          <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+        </div>
+        <p class="body-regular" style="font-style:italic;font-size:15px;line-height:1.75;margin-bottom:20px;flex:1">
+          "Trygg, proffsig och varm vård för hela familjen. Vi har gått på Hälsopunkten i över 5 år nu — både jag och mina två barn. Barnen älskar att komma hit! Dr. Khalil är fantastisk med barn, hon får dem att slappna av och till och med tycka att det är roligt att gå till doktorn. Personalen i receptionen är alltid vänlig och hjälpsam. 5 stjärnor."
+        </p>
+        <div style="display:flex;align-items:center;gap:14px">
+          <div style="width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#e76f51,#f4a261);display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 4px 12px rgba(231,111,81,0.15)">
+            <span style="font-size:18px;font-weight:700;color:#fff">LE</span>
+          </div>
+          <div style="flex:1;min-width:0">
+            <div style="font-size:15px;font-weight:650;color:var(--clr-text);line-height:1.2">Linda Ekström</div>
+            <span class="badge badge-primary" style="font-size:11px;padding:3px 10px;margin-top:4px">✅ Verifierad patient · 5 år</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ─── JOHAN PERSSON ─── -->
+      <div class="card fade-in" style="padding:36px 32px;display:flex;flex-direction:column">
+        <div class="testimonial-stars" style="display:flex;gap:3px;font-size:20px;color:#ffd700;margin-bottom:14px">
+          <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+        </div>
+        <p class="body-regular" style="font-style:italic;font-size:15px;line-height:1.75;margin-bottom:20px;flex:1">
+          "Efter år av ryggproblem fick jag äntligen rätt hjälp hos Hälsopunkten. Dr. Lindström tog sig verkligen tid att gå igenom min historia, skickade mig vidare till en duktig sjukgymnast och följde sedan upp noggrant. För första gången på två år känner jag att jag är på rätt väg. Att ha en fast läkare som känner till hela min bakgrund gör otroligt stor skillnad."
+        </p>
+        <div style="display:flex;align-items:center;gap:14px">
+          <div style="width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--clr-primary),#2a9d8f);display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 4px 12px rgba(10,110,110,0.15)">
+            <span style="font-size:18px;font-weight:700;color:#fff">JP</span>
+          </div>
+          <div style="flex:1;min-width:0">
+            <div style="font-size:15px;font-weight:650;color:var(--clr-text);line-height:1.2">Johan Persson</div>
+            <span class="badge badge-primary" style="font-size:11px;padding:3px 10px;margin-top:4px">✅ Verifierad patient · 2 år</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ─── FATIMA ALI ─── -->
+      <div class="card fade-in fade-in-delay-1" style="padding:36px 32px;display:flex;flex-direction:column">
+        <div class="testimonial-stars" style="display:flex;gap:3px;font-size:20px;color:#ffd700;margin-bottom:14px">
+          <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+        </div>
+        <p class="body-regular" style="font-style:italic;font-size:15px;line-height:1.75;margin-bottom:20px;flex:1">
+          "Som nyinflyttad till Stockholm var jag orolig att hitta en bra vårdcentral. Vilken tur att jag hittade Hälsopunkten! Redan vid första besöket kände jag mig välkommen och omhändertagen. Personalen hjälpte mig med allt från listning till bokning och läkaren tog sig tid att förstå min hälsosituation. Ett år senare är jag fortfarande lika nöjd — här stannar jag."
+        </p>
+        <div style="display:flex;align-items:center;gap:14px">
+          <div style="width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#0a6e6e,#2a9d8f);display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 4px 12px rgba(10,110,110,0.15)">
+            <span style="font-size:18px;font-weight:700;color:#fff">FA</span>
+          </div>
+          <div style="flex:1;min-width:0">
+            <div style="font-size:15px;font-weight:650;color:var(--clr-text);line-height:1.2">Fatima Ali</div>
+            <span class="badge badge-primary" style="font-size:11px;padding:3px 10px;margin-top:4px">✅ Verifierad patient · 1 år</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ─── ANDERS LIND ─── -->
+      <div class="card fade-in fade-in-delay-2" style="padding:36px 32px;display:flex;flex-direction:column">
+        <div class="testimonial-stars" style="display:flex;gap:3px;font-size:20px;color:#ffd700;margin-bottom:14px">
+          <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+        </div>
+        <p class="body-regular" style="font-style:italic;font-size:15px;line-height:1.75;margin-bottom:20px;flex:1">
+          "Hälsokontrollen var extremt grundlig och professionell. De tog blodprover, EKG, gick igenom min livsstil och gav mig personliga rekommendationer baserade på resultaten. Uppföljningsrapporten var utförlig och lätt att förstå. Kändes tryggt att få allt på samma ställe. Jag har varit patient sedan 2021 och rekommenderar Hälsopunkten till alla kollegor och vänner."
+        </p>
+        <div style="display:flex;align-items:center;gap:14px">
+          <div style="width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--clr-primary-dark),var(--clr-primary));display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 4px 12px rgba(10,110,110,0.15)">
+            <span style="font-size:18px;font-weight:700;color:#fff">AL</span>
+          </div>
+          <div style="flex:1;min-width:0">
+            <div style="font-size:15px;font-weight:650;color:var(--clr-text);line-height:1.2">Anders Lind</div>
+            <span class="badge badge-primary" style="font-size:11px;padding:3px 10px;margin-top:4px">✅ Verifierad patient · Sedan 2021</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Load more hint -->
+    <div class="fade-in text-center mt-48">
+      <p style="font-size:14px;color:var(--clr-text-lighter);margin-bottom:6px">Visar 6 av 1 247 omdömen</p>
+      <div style="width:60px;height:3px;background:var(--clr-primary);border-radius:3px;margin:0 auto;opacity:0.3"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── LÄMNA EN RECENSION ─── -->
+<section class="section" style="background:var(--clr-white)">
+  <div class="container">
+    <div class="fade-in" style="max-width:680px;margin:0 auto;text-align:center;padding:48px 40px;background:linear-gradient(135deg,var(--clr-primary-light),#f0fdfa);border-radius:var(--radius-lg);box-shadow:var(--shadow-sm);border:1px solid rgba(10,110,110,0.08)">
+      <div style="font-size:48px;margin-bottom:16px">✍️</div>
+      <div class="section-label" style="display:inline-flex">Dela din upplevelse</div>
+      <h2 class="display-2" style="margin-bottom:14px">Lämna en recension</h2>
+      <p class="body-regular" style="font-size:16px;line-height:1.7;margin-bottom:24px;max-width:520px;margin-left:auto;margin-right:auto">
+        Din åsikt betyder allt för oss. Genom att lämna ett omdöme hjälper du andra patienter att hitta rätt vård — och du hjälper oss att bli bättre.
+      </p>
+      <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap">
+        <a href="https://www.google.com/maps" target="_blank" class="btn btn-primary" style="gap:10px">
+          <span style="font-size:18px">⭐</span> Skriv på Google
+        </a>
+        <a href="https://www.1177.se" target="_blank" class="btn btn-outline" style="gap:10px">
+          <span style="font-size:18px">🏥</span> Skriv på 1177
+        </a>
+      </div>
+      <p style="font-size:12px;color:var(--clr-text-lighter);margin-top:20px">Det tar bara 1–2 minuter. Alla omdömen granskas för att säkerställa äkthet.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ─── STATISTIK ─── -->
+<section class="section" style="background:linear-gradient(135deg,var(--clr-primary) 0%,#085555 100%);padding:80px 0">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:32px;text-align:center;color:#fff">
+      <div class="fade-in">
+        <strong style="display:block;font-size:36px;font-weight:750;letter-spacing:-0.03em;margin-bottom:4px">12 000+</strong>
+        <span style="font-size:14px;opacity:0.7;font-weight:500">Nöjda patienter</span>
+      </div>
+      <div class="fade-in fade-in-delay-1">
+        <strong style="display:block;font-size:36px;font-weight:750;letter-spacing:-0.03em;margin-bottom:4px">1 247</strong>
+        <span style="font-size:14px;opacity:0.7;font-weight:500">Omdömen insamlade</span>
+      </div>
+      <div class="fade-in fade-in-delay-2">
+        <strong style="display:block;font-size:36px;font-weight:750;letter-spacing:-0.03em;margin-bottom:4px">98 %</strong>
+        <span style="font-size:14px;opacity:0.7;font-weight:500">Rekommenderar oss</span>
+      </div>
+      <div class="fade-in fade-in-delay-3">
+        <strong style="display:block;font-size:36px;font-weight:750;letter-spacing:-0.03em;margin-bottom:4px">4.9</strong>
+        <span style="font-size:14px;opacity:0.7;font-weight:500">⭐ i genomsnitt</span>
+      </div>
+    </div>
+    <style>
+      @media(max-width:768px){
+        section[style*="background:linear-gradient(135deg,var(--clr-primary)"] > div > div{grid-template-columns:1fr 1fr!important;gap:24px!important}
+      }
+      @media(max-width:480px){
+        section[style*="background:linear-gradient(135deg,var(--clr-primary)"] > div > div{grid-template-columns:1fr!important}
+      }
+    </style>
+  </div>
+</section>
+
+<!-- ─── CTA ─── -->
+<section class="section" style="background:var(--clr-white);padding:80px 0;text-align:center">
+  <div class="container fade-in" style="max-width:640px">
+    <div style="display:inline-flex;align-items:center;gap:8px;background:var(--clr-primary-light);padding:6px 18px;border-radius:50px;font-size:13px;font-weight:600;color:var(--clr-primary);margin-bottom:16px">📅 Boka din tid idag</div>
+    <h2 class="display-2" style="margin-bottom:16px">Upplev själv varför tusentals patienter väljer oss</h2>
+    <p class="body-regular" style="font-size:16px;margin-bottom:28px;max-width:520px;margin-left:auto;margin-right:auto">
+      Oavsett om du behöver en rutinkontroll, vaccin inför resan eller hjälp med ett långvarigt besvär — våra erfarna läkare finns här för dig. Boka din tid redan idag.
+    </p>
+    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap">
+      <a href="kontakt.html" class="btn btn-primary btn-lg">Boka tid nu →</a>
+      <a href="tel:0812345600" class="btn btn-outline btn-lg">Ring 08-123 456 00</a>
+    </div>
+    <div style="margin-top:24px;display:flex;justify-content:center;gap:24px;flex-wrap:wrap;font-size:14px;color:var(--clr-text-lighter)">
+      <span>🕒 Drop-in mån–fre 08–18</span>
+      <span>📍 Storgatan 42, Stockholm</span>
+    </div>
+  </div>
+</section>
+
+<!-- ─── TRUST BADGES ─── -->
+<section class="section" style="background:var(--clr-bg);padding:60px 0">
+  <div class="container fade-in text-center">
+    <p style="font-size:13px;text-transform:uppercase;letter-spacing:0.08em;color:var(--clr-text-lighter);font-weight:600;margin-bottom:24px">Vi är certifierade & anslutna till</p>
+    <div style="display:flex;justify-content:center;flex-wrap:wrap;gap:40px;align-items:center;opacity:0.5">
+      <span style="font-size:22px;font-weight:700;color:var(--clr-text);letter-spacing:-0.02em">🏥 1177</span>
+      <span style="font-size:20px;font-weight:600;color:var(--clr-text);letter-spacing:-0.02em">⚕️ IVO</span>
+      <span style="font-size:20px;font-weight:600;color:var(--clr-text);letter-spacing:-0.02em">🛡️ Läkemedels- verket</span>
+      <span style="font-size:18px;font-weight:600;color:var(--clr-text);letter-spacing:-0.02em">⭐ Svensk Sjukvård</span>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOOTER ─── -->
+<footer>
+  <div class="container footer-main">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">✦</span>
+          Hälsopunkten
+        </a>
+        <p>En allmänklinik med fokus på trygg, personlig och tillgänglig vård för hela familjen. Storgatan 42, Stockholm.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Facebook">fb</a>
+          <a href="#" aria-label="Instagram">ig</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+      <div>
+        <h4>Tjänster</h4>
+        <ul>
+          <li><a href="tjanster.html">Allmänläkarvård</a></li>
+          <li><a href="tjanster.html">Vaccinationer</a></li>
+          <li><a href="tjanster.html">Hälsokontroll</a></li>
+          <li><a href="tjanster.html">Stress & mental hälsa</a></li>
+          <li><a href="tjanster.html">Barn & ungdomsvård</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Om oss</h4>
+        <ul>
+          <li><a href="om-oss.html">Vår historia</a></li>
+          <li><a href="lakare.html">Vårt team</a></li>
+          <li><a href="recensioner.html">Recensioner</a></li>
+          <li><a href="#">Lediga tjänster</a></li>
+          <li><a href="#">Integritetspolicy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        <ul>
+          <li><a href="kontakt.html">Boka tid</a></li>
+          <li><a href="tel:0812345600">08-123 456 00</a></li>
+          <li><a href="mailto:info@halsopunkten.se">info@halsopunkten.se</a></li>
+          <li><a href="kontakt.html">Vanliga frågor</a></li>
+          <li><a href="#">Patienträttigheter</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 Hälsopunkten — Alla rättigheter reserverade.</span>
+    <span>Webbplatsen är endast avsedd för informationsändamål.</span>
+  </div>
+</footer>
+
+<script>
+// Mobile toggle
+const toggle = document.getElementById('mobileToggle');
+const nav = document.getElementById('nav');
+toggle.addEventListener('click', () => {
+  toggle.classList.toggle('active');
+  nav.classList.toggle('open');
+});
+document.querySelectorAll('.nav a').forEach(a => {
+  a.addEventListener('click', () => {
+    if (window.innerWidth <= 768) {
+      toggle.classList.remove('active');
+      nav.classList.remove('open');
+    }
+  });
+});
+// Header scroll
+document.getElementById('header').classList.toggle('scrolled', window.scrollY > 20);
+window.addEventListener('scroll', () => {
+  document.getElementById('header').classList.toggle('scrolled', window.scrollY > 20);
+});
+// Scroll animations
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+  });
+}, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>

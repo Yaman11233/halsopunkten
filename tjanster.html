@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Våra tjänster — Hälsopunkten</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ─── HEADER ─── -->
+<header id="header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-icon">✦</span>
+      Hälsopunkten
+    </a>
+    <nav class="nav" id="nav">
+      <a href="index.html">Hem</a>
+      <a href="tjanster.html" class="active">Tjänster</a>
+      <a href="om-oss.html">Om oss</a>
+      <a href="lakare.html">Läkare</a>
+      <a href="recensioner.html">Recensioner</a>
+      <a href="kontakt.html">Kontakt</a>
+      <a href="kontakt.html" class="btn btn-primary">Boka tid</a>
+    </nav>
+    <button class="mobile-toggle" id="mobileToggle" aria-label="Meny">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ─── PAGE HERO ─── -->
+<section class="page-hero">
+  <div class="container fade-in">
+    <div class="breadcrumb">
+      <a href="index.html">Hem</a>
+      <span>›</span>
+      <span>Tjänster</span>
+    </div>
+    <h1 class="display-1">Våra tjänster</h1>
+    <p>Ett brett spektrum av allmänmedicinska tjänster — från rutinkontroller till specialistvård — för hela familjen. Vi finns här för dig.</p>
+  </div>
+</section>
+
+<!-- ─── TJÄNSTER (8 st i grid-3) ─── -->
+<section class="section">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-label">🩺 Vad vi erbjuder</div>
+      <h2 class="display-2">All vård du behöver — på ett ställe</h2>
+      <p class="section-subtitle">Våra erfarna läkare och specialistsjuksköterskor ger dig trygg och personlig vård för hela livet.</p>
+    </div>
+    <div class="grid-3">
+
+      <!-- Allmänläkarvård -->
+      <div class="card fade-in" style="padding:36px 32px;display:flex;flex-direction:column">
+        <div style="width:56px;height:56px;border-radius:var(--radius-sm);background:linear-gradient(135deg,var(--clr-primary-light),#d4f0f0);display:flex;align-items:center;justify-content:center;font-size:28px;margin-bottom:18px;flex-shrink:0">🩺</div>
+        <h3 class="heading-2" style="margin-bottom:10px">Allmänläkarvård</h3>
+        <p class="body-regular" style="margin-bottom:16px;flex:1">Professionell konsultation, diagnos och behandling för alla vanliga åkommor. Våra läkare lyssnar noggrant och gör en helhetsbedömning av din hälsa.</p>
+        <div style="margin-bottom:16px">
+          <p style="font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:0.05em;color:var(--clr-primary);margin-bottom:8px">Vad ingår</p>
+          <ul style="display:flex;flex-direction:column;gap:4px">
+            <li style="font-size:14px;color:var(--clr-text-light);display:flex;align-items:center;gap:8px">✓ Läkarbedömning</li>
+            <li style="font-size:14px;color:var(--clr-text-light);display:flex;align-items:center;gap:8px">✓ Recept</li>
+            <li style="font-size:14px;color:var(--clr-text-light);display:flex;align-items:center;gap:8px">✓ Sjukskrivning</li>
+            <li style="font-size:14px;color:var(--clr-text-light);display:flex;align-items:center;gap:8px">✓ Remiss</li>
+          </ul>
+        </div>
+        <a href="kontakt.html" class="btn btn-primary btn-sm" style="align-self:flex-start">Boka tid →</a>
+      </div>
+
+      <!-- Vaccinationer -->
+      <div class="card fade-in fade-in-delay-1" style="padding:36px 32px;display:flex;flex-direction:column">
+        <div style="width:56px;height:56px;border-radius:var(--radius-sm);background:linear-gradient(135deg,var(--clr-primary-light),#d4f0f0);display:flex;align-items:center;justify-content:center;font-size:28px;margin-bottom:18px;flex-shrink:0">💉</div>
+        <h3 class="heading-2" style="margin-bottom:10px">Vaccinationer</h3>
+        <p class="body-regular" style="margin-bottom:16px;flex:1">Komplett vaccinationsprogram för barn, vuxna och resenärer. Vi följer Folkhälsomyndighetens rekommendationer och ger dig råd inför din resa.</p>
+        <div style="margin-bottom:16px">
+          <p style="font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:0.05em;color:var(--clr-primary);margin-bottom:8px">Vad ingår</p>
+          <ul style="display:flex;flex-direction:column;gap:4px">
+            <li style="font-size:14px;color:var(--clr-text-light);display:flex;align-items:center;gap:8px">✓ Influensavaccin</li>
+            <li style="font-size:14px;color:var(--clr-text-light);display:flex;align-items:center;gap:8px">✓ Resvaccin</li>
+            <li style="font-size:14px;color:var(--clr-text-light);display:flex;align-items:center;gap:8px">✓ BVC-program</li>
+            <li style="font-size:14px;color:var(--clr-text-light);display:flex;align-items:center;gap:8px">✓ Påfyllnadsdoser</li>
+          </ul>
+        </div>
+        <a href="kontakt.html" class="btn btn-primary btn-sm" style="align-self:flex-start">Boka tid →</a>
+      </div>
+
+      <!-- Hälsokontroll -->
+      <div class="card fade-in fade-in-delay-2" style="padding:36px 32px;display:flex;flex-direction:column">
+        <div style="width:56px;height:56px;border-radius:var(--radius-sm);background:linear-gradient(135deg,var(--clr-primary-light),#d4f0f0);display:flex;align-items:center;justify-content:center;font-size:28px;margin-bottom:18px;flex-shrink:0">❤️</div>
+        <h3 class="heading-2" style="margin-bottom:10px">Hälsokontroll</h3>
+        <p class="body-regular" style="margin-bottom:16px;flex:1">Förebyggande hälsokontroll med blodtryck, blodprover, EKG och en personlig hälsoprofil för att upptäcka risker i tid och optimera din hälsa.</p>
+        <div style="margin-bottom:16px">
+          <p style="font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:0.05em;color:var(--clr-primary);margin-bottom:8px">Vad ingår</p>
+          <ul style="display:flex;flex-direction:column;gap:4px">
+            <li style="font-size:14px;color:var(--clr-text-light);display:flex;align-items:center;gap:8px">✓ Blodtryck</li>
+            <li style="font-size:14px;color:var(--clr-text-light);display:flex;align-items:center;gap:8px">✓ Blodprover</li>
+            <li style="font-size:14px;color:var(--clr-text-light);display:flex;align-items:center;gap:8px">✓ EKG</li>
+            <li style="font-size:14px;color:var(--clr-text-light);display:flex;align-items:center;gap:8px">✓ Hälsoprofil</li>
+          </ul>
+        </div>
+        <a href="kontakt.html" class="btn btn-primary btn-sm" style="align-self:flex-start">Boka tid →</a>
+      </div>
+
+      <!-- Stress & mental hälsa -->
+      <div class="card fade-in" style="padding:36px 32px;display:flex;flex-direction:column">
+        <div style="width:56px;height:56px;border-radius:var(--radius-sm);background:linear-gradient(135deg,var(--clr-primary-light),#d4f0f0);display:flex;align-items:center;justify-content:center;font-size:28px;margin-bottom:18px;flex-shrink:0">🧠</div>
+        <h3 class="heading-2" style="margin-bottom:10px">Stress & mental hälsa</h3>
+        <p class="body-regular" style="margin-bottom:16px;flex:1">Stöd och behandling vid stress, ångest, utmattning och sömnproblem. Våra läkare erbjuder samtal, rådgivning och vid behov vidare remittering.</p>
+        <div style="margin-bottom:16px">
+          <p style="font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:0.05em;color:var(--clr-primary);margin-bottom:8px">Vad ingår</p>
+          <ul style="display:flex;flex-direction:column;gap:4px">
+            <li style="font-size:14px;color:var(--clr-text-light);display:flex;align-items:center;gap:8px">✓ Stresshantering</li>
+            <li style="font-size:14px;color:var(--clr-text-light);display:flex;align-items:center;gap:8px">✓ Ångest</li>
+            <li style="font-size:14px;color:var(--clr-text-light);display:flex;align-items:center;gap:8px">✓ Utmattning</li>
+            <li style="font-size:14px;color:var(--clr-text-light);display:flex;align-items:center;gap:8px">✓ Sömn</li>
+          </ul>
+        </div>
+        <a href="kontakt.html" class="btn btn-primary btn-sm" style="align-self:flex-start">Boka tid →</a>
+      </div>
+
+      <!-- Barn- & ungdomsvård -->
+      <div class="card fade-in fade-in-delay-1" style="padding:36px 32px;display:flex;flex-direction:column">
+        <div style="width:56px;height:56px;border-radius:var(--radius-sm);background:linear-gradient(135deg,var(--clr-primary-light),#d4f0f0);display:flex;align-items:center;justify-content:center;font-size:28px;margin-bottom:18px;flex-shrink:0">👶</div>
+        <h3 class="heading-2" style="margin-bottom:10px">Barn- & ungdomsvård</h3>
+        <p class="body-regular" style="margin-bottom:16px;flex:1">Trygg och omtänksam vård för barn och ungdomar från BVC-kontroller och vaccinationer till allergi- och astmautredning i en barnvänlig miljö.</p>
+        <div style="margin-bottom:16px">
+          <p style="font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:0.05em;color:var(--clr-primary);margin-bottom:8px">Vad ingår</p>
+          <ul style="display:flex;flex-direction:column;gap:4px">
+            <li style="font-size:14px;color:var(--clr-text-light);display:flex;align-items:center;gap:8px">✓ BVC-kontroll</li>
+            <li style="font-size:14px;color:var(--clr-text-light);display:flex;align-items:center;gap:8px">✓ Vaccination</li>
+            <li style="font-size:14px;color:var(--clr-text-light);display:flex;align-items:center;gap:8px">✓ Allergiutredning</li>
+            <li style="font-size:14px;color:var(--clr-text-light);display:flex;align-items:center;gap:8px">✓ Astma</li>
+          </ul>
+        </div>
+        <a href="kontakt.html" class="btn btn-primary btn-sm" style="align-self:flex-start">Boka tid →</a>
+      </div>
+
+      <!-- Recept & remisser -->
+      <div class="card fade-in fade-in-delay-2" style="padding:36px 32px;display:flex;flex-direction:column">
+        <div style="width:56px;height:56px;border-radius:var(--radius-sm);background:linear-gradient(135deg,var(--clr-primary-light),#d4f0f0);display:flex;align-items:center;justify-content:center;font-size:28px;margin-bottom:18px;flex-shrink:0">🔄</div>
+        <h3 class="heading-2" style="margin-bottom:10px">Recept & remisser</h3>
+        <p class="body-regular" style="margin-bottom:16px;flex:1">Snabb och smidig förnyelse av recept samt vidare remittering till specialist, fysioterapi eller laboratorium — ofta utan fysiskt besök.</p>
+        <div style="margin-bottom:16px">
+          <p style="font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:0.05em;color:var(--clr-primary);margin-bottom:8px">Vad ingår</p>
+          <ul style="display:flex;flex-direction:column;gap:4px">
+            <li style="font-size:14px;color:var(--clr-text-light);display:flex;align-items:center;gap:8px">✓ Receptförnyelse</li>
+            <li style="font-size:14px;color:var(--clr-text-light);display:flex;align-items:center;gap:8px">✓ Specialistremiss</li>
+            <li style="font-size:14px;color:var(--clr-text-light);display:flex;align-items:center;gap:8px">✓ Fysioterapi</li>
+            <li style="font-size:14px;color:var(--clr-text-light);display:flex;align-items:center;gap:8px">✓ Labbremiss</li>
+          </ul>
+        </div>
+        <a href="kontakt.html" class="btn btn-primary btn-sm" style="align-self:flex-start">Boka tid →</a>
+      </div>
+
+      <!-- Laboratorieprov -->
+      <div class="card fade-in" style="padding:36px 32px;display:flex;flex-direction:column">
+        <div style="width:56px;height:56px;border-radius:var(--radius-sm);background:linear-gradient(135deg,var(--clr-primary-light),#d4f0f0);display:flex;align-items:center;justify-content:center;font-size:28px;margin-bottom:18px;flex-shrink:0">🩻</div>
+        <h3 class="heading-2" style="margin-bottom:10px">Laboratorieprov</h3>
+        <p class="body-regular" style="margin-bottom:16px;flex:1">Heltäckande provtagning med blod-, urin- och allergitester i vårt eget laboratorium. Snabba svar och personlig uppföljning av resultaten.</p>
+        <div style="margin-bottom:16px">
+          <p style="font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:0.05em;color:var(--clr-primary);margin-bottom:8px">Vad ingår</p>
+          <ul style="display:flex;flex-direction:column;gap:4px">
+            <li style="font-size:14px;color:var(--clr-text-light);display:flex;align-items:center;gap:8px">✓ Blodprov</li>
+            <li style="font-size:14px;color:var(--clr-text-light);display:flex;align-items:center;gap:8px">✓ Urinprov</li>
+            <li style="font-size:14px;color:var(--clr-text-light);display:flex;align-items:center;gap:8px">✓ Allergitest</li>
+            <li style="font-size:14px;color:var(--clr-text-light);display:flex;align-items:center;gap:8px">✓ Odling</li>
+          </ul>
+        </div>
+        <a href="kontakt.html" class="btn btn-primary btn-sm" style="align-self:flex-start">Boka tid →</a>
+      </div>
+
+      <!-- Hemsjukvård -->
+      <div class="card fade-in fade-in-delay-1" style="padding:36px 32px;display:flex;flex-direction:column">
+        <div style="width:56px;height:56px;border-radius:var(--radius-sm);background:linear-gradient(135deg,var(--clr-primary-light),#d4f0f0);display:flex;align-items:center;justify-content:center;font-size:28px;margin-bottom:18px;flex-shrink:0">🏠</div>
+        <h3 class="heading-2" style="margin-bottom:10px">Hemsjukvård</h3>
+        <p class="body-regular" style="margin-bottom:16px;flex:1">Uppföljning och vård i hemmet för dig med nedsatt rörlighet eller kronisk sjukdom. Våra sjuksköterskor kommer hem till dig med omtanke och professionalitet.</p>
+        <div style="margin-bottom:16px">
+          <p style="font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:0.05em;color:var(--clr-primary);margin-bottom:8px">Vad ingår</p>
+          <ul style="display:flex;flex-direction:column;gap:4px">
+            <li style="font-size:14px;color:var(--clr-text-light);display:flex;align-items:center;gap:8px">✓ Sårvård</li>
+            <li style="font-size:14px;color:var(--clr-text-light);display:flex;align-items:center;gap:8px">✓ Läkemedel</li>
+            <li style="font-size:14px;color:var(--clr-text-light);display:flex;align-items:center;gap:8px">✓ Prover</li>
+            <li style="font-size:14px;color:var(--clr-text-light);display:flex;align-items:center;gap:8px">✓ Palliativ vård</li>
+          </ul>
+        </div>
+        <a href="kontakt.html" class="btn btn-primary btn-sm" style="align-self:flex-start">Boka tid →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ─── STATISTIK ─── -->
+<section class="section" style="background:linear-gradient(135deg,var(--clr-primary) 0%,#085555 100%);padding:80px 0">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:32px;text-align:center;color:#fff">
+      <div class="fade-in">
+        <strong style="display:block;font-size:36px;font-weight:750;letter-spacing:-0.03em;margin-bottom:4px">12 000+</strong>
+        <span style="font-size:14px;opacity:0.7;font-weight:500">Nöjda patienter</span>
+      </div>
+      <div class="fade-in fade-in-delay-1">
+        <strong style="display:block;font-size:36px;font-weight:750;letter-spacing:-0.03em;margin-bottom:4px">8</strong>
+        <span style="font-size:14px;opacity:0.7;font-weight:500">Specialistområden</span>
+      </div>
+      <div class="fade-in fade-in-delay-2">
+        <strong style="display:block;font-size:36px;font-weight:750;letter-spacing:-0.03em;margin-bottom:4px">15+</strong>
+        <span style="font-size:14px;opacity:0.7;font-weight:500">Års erfarenhet</span>
+      </div>
+      <div class="fade-in fade-in-delay-3">
+        <strong style="display:block;font-size:36px;font-weight:750;letter-spacing:-0.03em;margin-bottom:4px">4.9</strong>
+        <span style="font-size:14px;opacity:0.7;font-weight:500">⭐ i betyg</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FÖRBERED DIG (Accordion/FAQ) ─── -->
+<section class="section" style="background:var(--clr-white)">
+  <div class="container" style="max-width:800px">
+    <div class="section-header fade-in">
+      <div class="section-label">📋 Förbered dig</div>
+      <h2 class="display-2">Inför ditt besök</h2>
+      <p class="section-subtitle">Så här går det till hos oss — svar på de vanligaste frågorna inför ditt besök på Hälsopunkten.</p>
+    </div>
+    <div class="accordion fade-in" id="faqAccordion">
+
+      <div class="accordion-item">
+        <button class="accordion-trigger" onclick="toggleAccordion(this)">
+          <span>Vad ska jag ta med till mitt besök?</span>
+          <span class="icon">▾</span>
+        </button>
+        <div class="accordion-content">
+          <div class="accordion-content-inner">
+            <p>Ta med giltig legitimation (ID-kort, körkort eller pass) samt ditt personnummer. Om du har en pågående medicinlista, tidigare journalhandlingar eller remisser från annan vårdgivare är det bra att ta med dessa. Har du ett specifikt besvär kan du gärna anteckna dina symtom och frågor i förväg — det hjälper läkaren att få en snabbare och mer träffsäker bild.</p>
+            <p style="margin-top:10px">För barnbesök, ta gärna med BVC-kort och eventuella vaccinationsintyg. Om du kommer för provtagning, följ de specifika instruktioner du fått (t.ex. fasta inför blodprov).</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-trigger" onclick="toggleAccordion(this)">
+          <span>Hur lång tid tar ett besök?</span>
+          <span class="icon">▾</span>
+        </button>
+        <div class="accordion-content">
+          <div class="accordion-content-inner">
+            <p>De flesta läkarbesök tar mellan 15 och 30 minuter, beroende på dina besvär och vilken typ av undersökning som behövs. För mer omfattande hälsokontroller eller utredningar kan du räkna med 40–60 minuter.</p>
+            <p style="margin-top:10px">Om du bokar en akut tid (samma dag) planerar vi in 15–20 minuter. För barn- och ungdomsbesök avsätter vi generellt 30 minuter för att hinna skapa en trygg och lugn stämning. Du får alltid en tydlig tidsangivelse vid bokningstillfället.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-trigger" onclick="toggleAccordion(this)">
+          <span>Kan jag boka digitalt?</span>
+          <span class="icon">▾</span>
+        </button>
+        <div class="accordion-content">
+          <div class="accordion-content-inner">
+            <p>Ja, absolut! Du kan enkelt boka en tid via vår webbplats eller via 1177.se. Vi erbjuder även <strong>digitala videobesök</strong> för många ärenden som receptförnyelse, sjukskrivningsintyg, enklare rådgivning och uppföljning.</p>
+            <p style="margin-top:10px">Digitala besök bokas på samma sätt som fysiska — välj "Digitalt besök" vid bokningen. Du får en länk skickad till din e-post strax före den bokade tiden. Allt du behöver är en dator, surfplatta eller mobil med kamera och internetuppkoppling.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-trigger" onclick="toggleAccordion(this)">
+          <span>Vad kostar ett besök?</span>
+          <span class="icon">▾</span>
+        </button>
+        <div class="accordion-content">
+          <div class="accordion-content-inner">
+            <p>Ett vanligt läkarbesök kostar <strong>250 kr</strong> (ordinarie priser enligt Stockholms läns landstings taxa). Besök hos sjuksköterska kostar 150 kr. För barn och ungdomar upp till 20 år är besöken kostnadsfria enligt högkostnadsskyddet.</p>
+            <p style="margin-top:10px">Vaccinationer kan ha en separat kostnad beroende på vaccintyp — vi informerar dig om detta vid bokningen. Om du har ett giltigt högriskskydd eller frikort från 1177 är besöket kostnadsfritt. Vi tar emot kortbetalning, Swish och faktura.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ─── CTA ─── -->
+<section class="section" style="background:linear-gradient(135deg,var(--clr-primary) 0%,#085555 100%);padding:80px 0;text-align:center;color:#fff">
+  <div class="container fade-in">
+    <div style="display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,0.1);padding:6px 18px;border-radius:50px;font-size:13px;font-weight:600;margin-bottom:16px">📅 Redo att boka?</div>
+    <h2 class="display-2" style="color:#fff;margin-bottom:16px">Din hälsa kan inte vänta</h2>
+    <p style="color:rgba(255,255,255,0.7);font-size:17px;max-width:520px;margin:0 auto 28px">Våra erfarna läkare finns här för dig. Ring, boka online eller kom förbi — vi tar emot dig med omtanke och professionalism.</p>
+    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap">
+      <a href="kontakt.html" class="btn btn-white btn-lg">Boka tid nu →</a>
+      <a href="tel:0812345600" class="btn btn-outline btn-lg" style="border-color:rgba(255,255,255,0.3);color:#fff">Ring 08-123 456 00</a>
+    </div>
+    <div style="margin-top:32px;display:flex;justify-content:center;gap:32px;flex-wrap:wrap;font-size:14px;opacity:0.6">
+      <span>🕒 Drop-in mån–fre 08–18</span>
+      <span>📍 Storgatan 42, Stockholm</span>
+    </div>
+  </div>
+</section>
+
+<!-- ─── BETYG ─── -->
+<section class="section" style="background:var(--clr-white);padding:60px 0">
+  <div class="container fade-in text-center">
+    <p style="font-size:13px;text-transform:uppercase;letter-spacing:0.08em;color:var(--clr-text-lighter);font-weight:600;margin-bottom:24px">Vi är certifierade & anslutna till</p>
+    <div style="display:flex;justify-content:center;flex-wrap:wrap;gap:40px;align-items:center;opacity:0.5">
+      <span style="font-size:22px;font-weight:700;color:var(--clr-text);letter-spacing:-0.02em">🏥 1177</span>
+      <span style="font-size:20px;font-weight:600;color:var(--clr-text);letter-spacing:-0.02em">⚕️ IVO</span>
+      <span style="font-size:20px;font-weight:600;color:var(--clr-text);letter-spacing:-0.02em">🛡️ Läkemedels- verket</span>
+      <span style="font-size:18px;font-weight:600;color:var(--clr-text);letter-spacing:-0.02em">⭐ Svensk Sjukvård</span>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOOTER ─── -->
+<footer>
+  <div class="container footer-main">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">✦</span>
+          Hälsopunkten
+        </a>
+        <p>En allmänklinik med fokus på trygg, personlig och tillgänglig vård för hela familjen. Storgatan 42, Stockholm.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Facebook">fb</a>
+          <a href="#" aria-label="Instagram">ig</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+      <div>
+        <h4>Tjänster</h4>
+        <ul>
+          <li><a href="tjanster.html">Allmänläkarvård</a></li>
+          <li><a href="tjanster.html">Vaccinationer</a></li>
+          <li><a href="tjanster.html">Hälsokontroll</a></li>
+          <li><a href="tjanster.html">Stress & mental hälsa</a></li>
+          <li><a href="tjanster.html">Barn & ungdomsvård</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Om oss</h4>
+        <ul>
+          <li><a href="om-oss.html">Vår historia</a></li>
+          <li><a href="lakare.html">Vårt team</a></li>
+          <li><a href="recensioner.html">Recensioner</a></li>
+          <li><a href="#">Lediga tjänster</a></li>
+          <li><a href="#">Integritetspolicy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        <ul>
+          <li><a href="kontakt.html">Boka tid</a></li>
+          <li><a href="tel:0812345600">08-123 456 00</a></li>
+          <li><a href="mailto:info@halsopunkten.se">info@halsopunkten.se</a></li>
+          <li><a href="kontakt.html">Vanliga frågor</a></li>
+          <li><a href="#">Patienträttigheter</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 Hälsopunkten — Alla rättigheter reserverade.</span>
+    <span>Webbplatsen är endast avsedd för informationsändamål.</span>
+  </div>
+</footer>
+
+<script>
+// Mobile toggle
+const toggle = document.getElementById('mobileToggle');
+const nav = document.getElementById('nav');
+toggle.addEventListener('click', () => {
+  toggle.classList.toggle('active');
+  nav.classList.toggle('open');
+});
+document.querySelectorAll('.nav a').forEach(a => {
+  a.addEventListener('click', () => {
+    if (window.innerWidth <= 768) {
+      toggle.classList.remove('active');
+      nav.classList.remove('open');
+    }
+  });
+});
+// Header scroll
+document.getElementById('header').classList.toggle('scrolled', window.scrollY > 20);
+window.addEventListener('scroll', () => {
+  document.getElementById('header').classList.toggle('scrolled', window.scrollY > 20);
+});
+// Accordion toggle
+function toggleAccordion(btn) {
+  const item = btn.parentElement;
+  const isOpen = item.classList.contains('open');
+  document.querySelectorAll('.accordion-item').forEach(el => el.classList.remove('open'));
+  if (!isOpen) item.classList.add('open');
+}
+// Scroll animations
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+  });
+}, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
